@@ -1,0 +1,160 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "XVDTool/1.0.0": {
+        "dependencies": {
+          "LibXboxOne": "1.0.0",
+          "NDesk.Options.Core": "1.2.4"
+        },
+        "runtime": {
+          "XVDTool.dll": {}
+        }
+      },
+      "DiscUtils.Core/0.15.1-ci0002": {
+        "dependencies": {
+          "DiscUtils.Streams": "0.15.1-ci0002"
+        },
+        "runtime": {
+          "lib/netstandard2.0/DiscUtils.Core.dll": {
+            "assemblyVersion": "0.15.1.0",
+            "fileVersion": "0.15.1.0"
+          }
+        }
+      },
+      "DiscUtils.Ntfs/0.15.1-ci0002": {
+        "dependencies": {
+          "DiscUtils.Core": "0.15.1-ci0002"
+        },
+        "runtime": {
+          "lib/netstandard2.0/DiscUtils.Ntfs.dll": {
+            "assemblyVersion": "0.15.1.0",
+            "fileVersion": "0.15.1.0"
+          }
+        }
+      },
+      "DiscUtils.Streams/0.15.1-ci0002": {
+        "runtime": {
+          "lib/netstandard2.0/DiscUtils.Streams.dll": {
+            "assemblyVersion": "0.15.1.0",
+            "fileVersion": "0.15.1.0"
+          }
+        }
+      },
+      "DiscUtils.Vhd/0.15.1-ci0002": {
+        "dependencies": {
+          "DiscUtils.Core": "0.15.1-ci0002"
+        },
+        "runtime": {
+          "lib/netstandard2.0/DiscUtils.Vhd.dll": {
+            "assemblyVersion": "0.15.1.0",
+            "fileVersion": "0.15.1.0"
+          }
+        }
+      },
+      "NDesk.Options.Core/1.2.4": {
+        "runtime": {
+          "lib/netcoreapp2.1/NDesk.Options.dll": {
+            "assemblyVersion": "1.2.4.0",
+            "fileVersion": "1.2.4.0"
+          }
+        }
+      },
+      "Portable.BouncyCastle/1.8.5": {
+        "runtime": {
+          "lib/netstandard2.0/BouncyCastle.Crypto.dll": {
+            "assemblyVersion": "1.8.5.0",
+            "fileVersion": "1.8.5.50"
+          }
+        }
+      },
+      "System.IO.Packaging/4.5.0": {
+        "runtime": {
+          "lib/netstandard2.0/System.IO.Packaging.dll": {
+            "assemblyVersion": "4.0.3.0",
+            "fileVersion": "4.6.26515.6"
+          }
+        }
+      },
+      "LibXboxOne/1.0.0": {
+        "dependencies": {
+          "DiscUtils.Ntfs": "0.15.1-ci0002",
+          "DiscUtils.Vhd": "0.15.1-ci0002",
+          "Portable.BouncyCastle": "1.8.5",
+          "System.IO.Packaging": "4.5.0"
+        },
+        "runtime": {
+          "LibXboxOne.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "XVDTool/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DiscUtils.Core/0.15.1-ci0002": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-So/nT4jYYwUUhOPLFhof/YEx0CO0KVJBtSakpFt1kikMd6M0w1EIReaupFcIQKI1M7GnfuevD8cW3JzD1kdkbA==",
+      "path": "discutils.core/0.15.1-ci0002",
+      "hashPath": "discutils.core.0.15.1-ci0002.nupkg.sha512"
+    },
+    "DiscUtils.Ntfs/0.15.1-ci0002": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EgT9kzjTteW7QoE5kKKr6vSRYTNMOfgfiih5jhTo9KWHgIIprMY5RVxF5iEa9pzkb8ljKD2DKBR+0lyRCsVaRA==",
+      "path": "discutils.ntfs/0.15.1-ci0002",
+      "hashPath": "discutils.ntfs.0.15.1-ci0002.nupkg.sha512"
+    },
+    "DiscUtils.Streams/0.15.1-ci0002": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-y5D3QxWIQQxFHW67Omgd0RvKJP/sVFfsSHYek8dHCSVYMQaFb5qYxLGDkZ/YXMveRtdXcvA2E3uWVd4qAJVFYQ==",
+      "path": "discutils.streams/0.15.1-ci0002",
+      "hashPath": "discutils.streams.0.15.1-ci0002.nupkg.sha512"
+    },
+    "DiscUtils.Vhd/0.15.1-ci0002": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Y08QFtpTrMCtpMpwYLrwEh0zITm42ymR4CjRix47CwLOn81YH/hmPEGOnmLN3zTgqvWz17a8kY/sdHit5QVT7w==",
+      "path": "discutils.vhd/0.15.1-ci0002",
+      "hashPath": "discutils.vhd.0.15.1-ci0002.nupkg.sha512"
+    },
+    "NDesk.Options.Core/1.2.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AOB2WkDaC8TphCAWkQ6h2GYOpfo3gM1F98EHTjjOJiiLo1phQWKPfv7r2GFzXA86LPevJ5mZufHHnclD4EMrKQ==",
+      "path": "ndesk.options.core/1.2.4",
+      "hashPath": "ndesk.options.core.1.2.4.nupkg.sha512"
+    },
+    "Portable.BouncyCastle/1.8.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EaCgmntbH1sOzemRTqyXSqYjB6pLH7VCYHhhDYZ59guHSD5qPwhIYa7kfy0QUlmTRt9IXhaXdFhNuBUArp70Ng==",
+      "path": "portable.bouncycastle/1.8.5",
+      "hashPath": "portable.bouncycastle.1.8.5.nupkg.sha512"
+    },
+    "System.IO.Packaging/4.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OjtW5pGp1E7KE3ontBrzy+nSFJCM6pcbVDdo3gg4DauTfdtZKdeKvMVlADF4fSY+OfXWUp4qCvOSxIltt37LbA==",
+      "path": "system.io.packaging/4.5.0",
+      "hashPath": "system.io.packaging.4.5.0.nupkg.sha512"
+    },
+    "LibXboxOne/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
